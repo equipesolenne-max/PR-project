@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+models/
+*.npz
+*.tar
+*.pkl
+*.pt
+*.pth
+*.log
+FULL-v4/data/external/
+FULL-v4.1/cache/*
+!FULL-v4.1/cache/*.json

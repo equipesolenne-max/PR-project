@@ -1,0 +1,23 @@
+{
+  "score": "v4",
+  "mask": "guide",
+  "control": "q0.975",
+  "dev": [
+    "capsules",
+    "pcb1"
+  ],
+  "seeds": [
+    42,
+    73,
+    101
+  ],
+  "sha": {
+    "compute.py": "44421293b6d24c9aa6025cc7b471fb3c4ef04916170014c4051814e802f7a14d",
+    "calibration.py": "38e339d8799073848d0cd682ad6f963c9b3bfc2d3ff54e00aa63e33abc4f5645",
+    "score.py": "1a3ee8110d3a59e2914698f82d1ead18949d58943695f690d97e5b168b688681",
+    "develop.py": "0e59e2a84266913f1123f2cf29dd788117508a148246a140191fb725c44a5bd3",
+    "plan.md": "b96e3f575709e981df30e5914a097d63e454ea614426d9096681598c44ec0e2c",
+    "engine.py": "1c4370b12377195f170b568f9c84ccb7f7744241b9369a5cfdbd2c3067658166",
+    "1cls.csv": "a48557e6033318cb90556f706196bc9d247a776a23ea51aecee5a80dd0332995"
+  }
+}
